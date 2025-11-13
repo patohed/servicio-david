@@ -1,43 +1,95 @@
-# Astro Starter Kit: Minimal
+# Servicio de Reparaciones - David 🔧
 
-```sh
-npm create astro@latest -- --template minimal
+Página web profesional para servicios de reparaciones domésticas.
+
+## ✨ Características
+
+- 🎨 Diseño moderno y visualmente impactante
+- � Integración directa con WhatsApp
+- ⚡ Animaciones fluidas con Framer Motion
+- 📲 Totalmente responsive
+- 🚀 Optimizado para performance
+
+## �️ Tecnologías
+
+- **Astro** - Framework moderno y rápido
+- **React** - Para componentes interactivos
+- **Tailwind CSS v4** - Estilos utility-first
+- **Framer Motion** - Animaciones fluidas
+- **shadcn/ui** - Componentes UI profesionales
+
+## 💻 Desarrollo Local
+
+```bash
+# Instalar dependencias
+npm install
+
+# Iniciar servidor de desarrollo
+npm run dev
+
+# Construir para producción
+npm run build
+
+# Vista previa de producción
+npm run preview
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## 📦 Despliegue en Netlify
 
-## 🚀 Project Structure
+### Opción 1: Deploy desde Git (Recomendado)
 
-Inside of your Astro project, you'll see the following folders and files:
+1. Sube tu código a GitHub/GitLab/Bitbucket
+2. Ve a [Netlify](https://app.netlify.com) y crea una cuenta
+3. Click en "Add new site" → "Import an existing project"
+4. Conecta tu repositorio
+5. Netlify detectará automáticamente la configuración desde `netlify.toml`
+6. Click en "Deploy site"
+7. ¡Tu sitio estará en línea en minutos!
 
-```text
+### Opción 2: Deploy con Netlify CLI
+
+```bash
+# Instalar Netlify CLI
+npm install -g netlify-cli
+
+# Login a Netlify
+netlify login
+
+# Construir el proyecto
+npm run build
+
+# Deploy a producción
+netlify deploy --prod
+```
+
+### Opción 3: Drag & Drop
+
+1. Ejecuta `npm run build`
+2. Ve a [Netlify Drop](https://app.netlify.com/drop)
+3. Arrastra la carpeta `dist/` al navegador
+4. ¡Listo!
+
+## 📱 Contacto
+
+**WhatsApp:** 11 2726-2997  
+**Disponibilidad:** Lun - Sáb | 8am - 8pm
+
+## 📂 Estructura del Proyecto
+
+```
 /
-├── public/
+├── public/              # Archivos estáticos
 ├── src/
-│   └── pages/
-│       └── index.astro
+│   ├── components/      # Componentes React
+│   │   ├── ui/         # Componentes UI (Card, Button, Badge)
+│   │   └── HeroSection.tsx
+│   ├── lib/            # Utilidades
+│   ├── pages/          # Páginas de Astro
+│   └── styles/         # Estilos globales
+├── netlify.toml        # Configuración de Netlify
 └── package.json
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+---
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+© 2025 David - Reparaciones Domésticas | Profesional • Confiable • Efectivo
